@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking - TravelAura</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 🌐 Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">TravelAura</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="btn">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 📝 Booking Form -->
+   <main>
+    <section class="booking">
+      <h2>Book Your Trip</h2>
+      <form id="bookingForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="tour">Select Package</label>
+        <select id="tour" required>
+          <option value="">-- Choose a Package --</option>
+          <option>Goa Beach Trip</option>
+          <option>Manali Adventure</option>
+          <option>Royal Jaipur</option>
+          <option>Kashmir Paradise</option>
+          <option>Kerala Backwaters</option>
+        </select>
+
+        <label for="date">Travel Date</label>
+        <input type="date" id="date" required>
+
+        <label for="travelers">Number of Travelers</label>
+        <input type="number" id="travelers" min="1" value="1" required>
+
+        <button type="submit" class="btn">Confirm Booking</button>
+      </form>
+
+      <div id="confirmationMessage" class="confirmation"></div>
+    </section>
+  </main>
+
+  <!-- 📞 Footer -->
+  <footer>
+    <p>&copy; 2025 TravelAura | Designed by Vishal</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tours - TravelAura</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 🌐 Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">TravelAura</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html" class="active">Tours</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="btn">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🔎 Search / Filter Section -->
+   <main>
+  <section class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search destinations...">
+    <button onclick="searchTours()">Search</button>
+  </section>
+
+  <!-- 🧳 All Tours -->
+  <section class="all-tours">
+    <h2>Our Travel Packages</h2>
+    <div class="tour-cards" id="tourList">
+      <div class="card">
+        <img src="https://picsum.photos/id/1040/400/250" alt="Goa">
+        <h3>Goa Beach Trip</h3>
+        <p>3 Days | ₹8,000</p>
+        <a href="tour-details.html" class="btn">View Details</a>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/id/1042/400/250" alt="Manali">
+        <h3>Manali Adventure</h3>
+        <p>5 Days | ₹12,000</p>
+        <a href="tour-details.html" class="btn">View Details</a>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/id/1043/400/250" alt="Jaipur">
+        <h3>Royal Jaipur</h3>
+        <p>2 Days | ₹6,500</p>
+        <a href="tour-details.html" class="btn">View Details</a>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/id/1044/400/250" alt="Kashmir">
+        <h3>Kashmir Paradise</h3>
+        <p>6 Days | ₹15,000</p>
+        <a href="tour-details.html" class="btn">View Details</a>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/id/1050/400/250" alt="Kerala">
+        <h3>Kerala Backwaters</h3>
+        <p>4 Days | ₹10,500</p>
+        <a href="tour-details.html" class="btn">View Details</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- 📞 Footer -->
+  <footer>
+    <p>&copy; 2025 TravelAura | Designed by Vishal</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

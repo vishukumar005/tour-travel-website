@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - TravelAura</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 🌐 Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">TravelAura</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html" class="btn active">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🔑 Login Form -->
+   <main>
+  <section class="auth-form">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label for="loginEmail">Email</label>
+      <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" placeholder="Enter your password" required>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+    <p class="switch-auth">Don't have an account? <a href="register.html">Register</a></p>
+
+    <div id="loginMessage" class="confirmation"></div>
+  </section>
+  </main>
+
+  <!-- 📞 Footer -->
+  <footer>
+    <p>&copy; 2025 TravelAura | Designed by Vishal</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
